@@ -1,0 +1,43 @@
+# ──────────────────────────────────────────────────────────────
+# Large binaries — kept locally, not pushed (see README "Model Weights")
+# ──────────────────────────────────────────────────────────────
+checkpoints/
+*.pth
+*.pt
+
+# Reference papers — copyrighted, cited in the README rather than redistributed
+references/
+
+# Redundant archives kept only for safekeeping
+archive/
+*.zip
+
+# Large presentation — kept local
+docs/*.pptx
+
+# ──────────────────────────────────────────────────────────────
+# Python / Jupyter
+# ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.python-version
+
+# ──────────────────────────────────────────────────────────────
+# OS / editor
+# ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ──────────────────────────────────────────────────────────────
+# Data — BraTS volumes are large and license-restricted; never commit them
+# ──────────────────────────────────────────────────────────────
+*.nii
+*.nii.gz
+data/
